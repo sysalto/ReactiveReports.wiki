@@ -39,5 +39,19 @@ Listed below are the Scala methods that can be used to generate PDF reports.
 ### 2 - setExternalFont
 `def setExternalFont(externalFont: RFontFamily): Unit`
 
+**Parameters:**
+ - `externalFont: RFontFamily` - Variable that defines an external font family, and which will be attached to the report 
+
+**Example:**
+```
+val path = "examples/src/main/scala/com/sysalto/report/example/fonts/roboto/"
+val fontFamily = RFontFamily(name = "Roboto",
+			     regular = path + "Roboto-Regular.ttf",
+			     bold = Some(path + "Roboto-Bold.ttf"),
+			     italic = Some(path + "Roboto-Italic.ttf"),
+			     boldItalic = Some(path + "Roboto-BoldItalic.ttf"))
+report.setExternalFont(fontFamily)
+```
+
 # Java API
 
