@@ -5,7 +5,7 @@ Reactive Reports can be used from Scala and Java. Here is an outline of the meth
  - [Scala API](#scala-api)
     - [`Report` class](#report-class)
       - [Constructor](#report)
-      - [setExternalFont](#setexternalfont)
+      - [setExternalFont](#2---setexternalfont)
 
 ## Scala API
 Listed below are the Scala methods that can be used to generate PDF reports. 
