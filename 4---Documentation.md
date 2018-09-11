@@ -1,8 +1,11 @@
-# Scala API
-## Table of Contents
-1. [`Report(name: String, orientation: ReportPageOrientation, pageFormat: ReportPageFormat, persistence: PersistenceFactory. pdfCompression: Boolean)(implicit pdfFactory: PdfFactory)`](#1---report)
+Reactive Reports can be used from Scala and Java. Here is an outline of the methods in Scala and Java, their method signature and examples. 
 
+### Table of Contents
 
+ - [`Scala API`](#scala-api)
+    - [`Report(name: String, orientation: ReportPageOrientation, pageFormat: ReportPageFormat, persistence: PersistenceFactory. pdfCompression: Boolean)(implicit pdfFactory: PdfFactory)`](#1---report)
+
+## Scala API
 ### 1 - Report
 **Signature**
 
@@ -27,11 +30,11 @@
     
     E.g.: `implicit val pdfFactory: PdfFactory = new PdfNativeFactory()`
 
-  **Example**
-   ```
-   implicit val pdfFactory: PdfFactory = new PdfNativeFactory()
-   val report = Report("DailyTradingBlotter.pdf", ReportPageOrientation.LANDSCAPE)
-   ```
+**Example**
+ ```
+ implicit val pdfFactory: PdfFactory = new PdfNativeFactory()
+ val report = Report("DailyTradingBlotter.pdf", ReportPageOrientation.LANDSCAPE)
+ ```
 
 # Java API
 
