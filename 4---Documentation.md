@@ -4,10 +4,12 @@
 
 
 ### 1 - Report
-**Signature**: `Report(name: String, orientation: ReportPageOrientation.Value = ReportPageOrientation.PORTRAIT, pageFormat: ReportPageFormat = LetterFormat,
+**Signature**
+
+`Report(name: String, orientation: ReportPageOrientation.Value = ReportPageOrientation.PORTRAIT, pageFormat: ReportPageFormat = LetterFormat,
                   persistence: PersistenceFactory = null, pdfCompression: Boolean = true)(implicit pdfFactory: PdfFactory)`
 
-**Parameters**:
+**Parameters**
 
  - `name: String` - Name of the output PDF file
 
@@ -19,10 +21,15 @@
 
  - `pdfCompression: Boolean` - When it writes the PDF, the PDF blocks are compressed. It means the PDF has a small size. By default, it's `True`. It can be set to `False` to debug the PDF.  
 
+ - `implicit pdfFactory: PdfFactory` - An implicit parameter, which can be taken from context. This parameter needs to be defined as `implicit` before this function call. The only value, currently, is `PdfNativeFactory`
+    
+    E.g.: `implicit val pdfFactory: PdfFactory = new PdfNativeFactory()`
 
-
-
-
+  **Example**
+   ```
+   implicit val pdfFactory: PdfFactory = new PdfNativeFactory()
+   val report1 = Report("DailyTradingBlotter.pdf", ReportPageOrientation.LANDSCAPE)
+   ```
 
 # Java API
 
