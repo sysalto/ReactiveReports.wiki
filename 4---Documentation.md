@@ -3,12 +3,12 @@ Reactive Reports can be used from Scala and Java. Here is an outline of the meth
 ### Table of Contents
 
  - [`Scala API`](#scala-api)
-    - [`Report(name: String, orientation: ReportPageOrientation, pageFormat: ReportPageFormat, persistence: PersistenceFactory. pdfCompression: Boolean)(implicit pdfFactory: PdfFactory)`](#1---report)
+    - [`Report(name: String, orientation: ReportPageOrientation, pageFormat: ReportPageFormat, persistence: PersistenceFactory. pdfCompression: Boolean)(implicit pdfFactory: PdfFactory)`](#report)
 
 ## Scala API
 Listed below are the Scala methods that can be used to generate PDF reports. 
 
-### 1 - Report
+### Report
 **Signature**
 
 `Report(name: String, orientation: ReportPageOrientation.Value = ReportPageOrientation.PORTRAIT, pageFormat: ReportPageFormat = LetterFormat,persistence: PersistenceFactory = null, pdfCompression: Boolean = true)(implicit pdfFactory: PdfFactory)`
