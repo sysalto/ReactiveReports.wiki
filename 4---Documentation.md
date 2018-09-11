@@ -2,13 +2,16 @@ Reactive Reports can be used from Scala and Java. Here is an outline of the meth
 
 ### Table of Contents
 
- - [`Scala API`](#scala-api)
-    - [`Report(name: String, orientation: ReportPageOrientation, pageFormat: ReportPageFormat, persistence: PersistenceFactory. pdfCompression: Boolean)(implicit pdfFactory: PdfFactory)`](#report)
+ - [Scala API](#scala-api)
+    - [`Report` class](#report-class)
+      - [Constructor](#report)
+      - [setExternalFont](#setexternalfont)
 
 ## Scala API
 Listed below are the Scala methods that can be used to generate PDF reports. 
 
-### Report
+## Report Class
+### 1 - Constructor
 `Report(name: String, orientation: ReportPageOrientation.Value = ReportPageOrientation.PORTRAIT, pageFormat: ReportPageFormat = LetterFormat,persistence: PersistenceFactory = null, pdfCompression: Boolean = true)(implicit pdfFactory: PdfFactory)`
 
 **Return type:**
@@ -35,6 +38,9 @@ Listed below are the Scala methods that can be used to generate PDF reports.
  implicit val pdfFactory: PdfFactory = new PdfNativeFactory()
  val report = Report("DailyTradingBlotter.pdf", ReportPageOrientation.LANDSCAPE)
  ```
+
+### 2 - setExternalFont
+`def setExternalFont(externalFont: RFontFamily): Unit`
 
 # Java API
 
