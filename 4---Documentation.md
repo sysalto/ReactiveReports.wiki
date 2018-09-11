@@ -6,8 +6,10 @@
 ### 1 - Report
 **Signature**
 
-`Report(name: String, orientation: ReportPageOrientation.Value = ReportPageOrientation.PORTRAIT, pageFormat: ReportPageFormat = LetterFormat,
-                  persistence: PersistenceFactory = null, pdfCompression: Boolean = true)(implicit pdfFactory: PdfFactory)`
+`Report(name: String, orientation: ReportPageOrientation.Value = ReportPageOrientation.PORTRAIT, pageFormat: ReportPageFormat = LetterFormat,persistence: PersistenceFactory = null, pdfCompression: Boolean = true)(implicit pdfFactory: PdfFactory)`
+
+**Return type**
+ - `Report` instance
 
 **Parameters**
 
@@ -28,7 +30,7 @@
   **Example**
    ```
    implicit val pdfFactory: PdfFactory = new PdfNativeFactory()
-   val report1 = Report("DailyTradingBlotter.pdf", ReportPageOrientation.LANDSCAPE)
+   val report = Report("DailyTradingBlotter.pdf", ReportPageOrientation.LANDSCAPE)
    ```
 
 # Java API
