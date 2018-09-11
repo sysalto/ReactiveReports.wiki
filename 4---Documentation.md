@@ -11,11 +11,13 @@
 
  - `name: String` - Name of the output PDF file
 
- - `orientation: ReportPageOrientation` - can be `ReportPageOrientation.PORTRAIT` or `ReportPageOrientation.LANDSCAPE`
+ - `orientation: ReportPageOrientation` - can be `ReportPageOrientation.PORTRAIT` or `ReportPageOrientation.LANDSCAPE`. Default is `ReportPageOrientation.PORTRAIT`.
 
- - `pageFormat: ReportPageFormat` 
- - `persistence: PersistenceFactory` 
- - `pdfCompression: Boolean`
+ - `pageFormat: ReportPageFormat`  - Format, or size, of the page. The default is `LetterFormat`. Other formats are `CustomFormat`, `A3Format`, `A4Format`, `A5Format`
+
+ - `persistence: PersistenceFactory` - Memory manager plugin. This is a plugin that is used for memory pagination. The default value is `null`, and for this, it uses RocksDB plugin. Other examples are Derby plugin, Hash Table in memory
+
+ - `pdfCompression: Boolean` - When it writes the PDF, the PDF blocks are compressed. It means the PDF has a small size. By default, it's `True`. It can be set to `False` to debug the PDF.  
 
 
 
