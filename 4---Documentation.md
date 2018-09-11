@@ -9,14 +9,12 @@ Reactive Reports can be used from Scala and Java. Here is an outline of the meth
 Listed below are the Scala methods that can be used to generate PDF reports. 
 
 ### Report
-**Signature**
-
 `Report(name: String, orientation: ReportPageOrientation.Value = ReportPageOrientation.PORTRAIT, pageFormat: ReportPageFormat = LetterFormat,persistence: PersistenceFactory = null, pdfCompression: Boolean = true)(implicit pdfFactory: PdfFactory)`
 
-**Return type**
+**Return type:**
  - `Report` instance
 
-**Parameters**
+**Parameters:**
 
  - `name: String` - Name of the output PDF file
 
@@ -32,7 +30,7 @@ Listed below are the Scala methods that can be used to generate PDF reports.
     
     E.g.: `implicit val pdfFactory: PdfFactory = new PdfNativeFactory()`
 
-**Example**
+**Example:**
  ```
  implicit val pdfFactory: PdfFactory = new PdfNativeFactory()
  val report = Report("DailyTradingBlotter.pdf", ReportPageOrientation.LANDSCAPE)
