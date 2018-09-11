@@ -14,9 +14,6 @@ Listed below are the Scala methods that can be used to generate PDF reports.
 ### 1 - Constructor
 `Report(name: String, orientation: ReportPageOrientation.Value = ReportPageOrientation.PORTRAIT, pageFormat: ReportPageFormat = LetterFormat,persistence: PersistenceFactory = null, pdfCompression: Boolean = true)(implicit pdfFactory: PdfFactory)`
 
-**Return type:**
- - `Report` instance
-
 **Parameters:**
 
  - `name: String` - Name of the output PDF file
